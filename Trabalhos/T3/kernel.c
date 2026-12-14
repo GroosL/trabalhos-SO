@@ -362,7 +362,7 @@ sys_newproc(int appId)
     p->pt[128 + i] = 0x6000 | qp;
   }
 
-  p->quadro[6] = 0;
+  p->quadro[6] = 0xFFFE;
   p->quadro[7] = 0;
   p->quadro[8] = 0x4000;
   p->quadro[12] = (int)p->pt;
